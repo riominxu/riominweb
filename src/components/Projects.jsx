@@ -317,7 +317,7 @@ export default function Projects({ onOpen }) {
       <div className="container">
         <div className="section-head" data-reveal>
           <div className="section-head__left">
-            <span className="section-index">02</span>
+            <span className="section-index">01</span>
             <span className="section-name">SELECTED WORK / 精选项目</span>
           </div>
           <span className="section-meta">2023 — 2026</span>

@@ -46,7 +46,7 @@ export default function Contact() {
       <div className="container contact__inner">
         <div className="section-head contact__head" data-reveal>
           <div className="section-head__left">
-            <span className="section-index">03</span>
+            <span className="section-index">02</span>
             <span className="section-name">CONTACT / 联系</span>
           </div>
           <span className="section-meta">THE NEXT CHAPTER</span>
@@ -105,7 +105,8 @@ export default function Contact() {
               </div>
               <div>
                 <dt>PHONE</dt>
-                <dd>
+                <dd className="contact__phone-list">
+                  <a href={`tel:${profile.phoneHK}`}>{profile.phoneHKDisplay}</a>
                   <a href={`tel:${profile.phone}`}>{profile.phoneDisplay}</a>
                 </dd>
               </div>

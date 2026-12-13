@@ -149,7 +149,7 @@ export default function Hero() {
           </div>
 
           <div className="hero__footer-center">
-            <a className="scroll-orbit" href="#about" aria-label="向下滚动，了解我">
+            <a className="scroll-orbit" href="#work" aria-label="向下滚动，查看项目">
               <svg viewBox="0 0 100 100" aria-hidden="true">
                 <defs>
                   <path

@@ -64,7 +64,6 @@ src/
     Header.jsx            — all-visible nav + frosted floating bar after the first screen
     Hero.jsx              — fullscreen video hero
     Ticker.jsx
-    About.jsx             — portrait, bio, contact, stats, capabilities, timeline
     Projects.jsx          — category-led project grids and placeholder state
     ProjectModal.jsx      — case-study dialog
     Contact.jsx           — fullscreen closing page

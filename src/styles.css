@@ -166,7 +166,6 @@ a {
   padding: clamp(120px, 11.5vw, 190px) 0;
 }
 
-#about,
 #work,
 #contact {
   scroll-margin-top: 86px;
@@ -3314,6 +3313,12 @@ a.contact-row__value:hover {
   font-size: 12px;
   line-height: 1.6;
   overflow-wrap: anywhere;
+}
+
+.contact__phone-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
 }
 
 .contact__details a {

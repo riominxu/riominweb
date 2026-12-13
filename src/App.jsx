@@ -2,7 +2,6 @@ import { useCallback, useState } from 'react';
 import Header from './components/Header';
 import ProjectShelf from './components/ProjectShelf';
 import Ticker from './components/Ticker';
-import About from './components/About';
 import Projects from './components/Projects';
 import Contact from './components/Contact';
 import ProjectModal from './components/ProjectModal';
@@ -44,7 +43,6 @@ export default function App() {
       <main id="main-content">
         <ProjectShelf onOpen={setActiveProject} />
         <Ticker />
-        <About />
         <Projects onOpen={setActiveProject} />
         <Contact />
       </main>

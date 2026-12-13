@@ -166,6 +166,8 @@ export const profile = {
   email: 'u3652923@connect.hku.hk',
   phone: '18924578084',
   phoneDisplay: '+86 189 2457 8084',
+  phoneHK: '+85246949097',
+  phoneHKDisplay: '+852 4694 9097',
   wechat: 'melodramma0721',
   location: '香港 / 佛山',
   availability: 'Open for select projects · 2026',
@@ -178,9 +180,8 @@ export const profile = {
  */
 export const navItems = [
   { id: 'top', index: '00', label: '首页' },
-  { id: 'about', index: '01', label: '关于' },
-  { id: 'work', index: '02', label: '项目' },
-  { id: 'contact', index: '03', label: '联系' },
+  { id: 'work', index: '01', label: '项目' },
+  { id: 'contact', index: '02', label: '联系' },
 ];
 
 export const heroRoles = ['品牌视觉', 'AI 共创', '编辑设计', '空间叙事'];
