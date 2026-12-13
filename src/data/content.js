@@ -138,31 +138,25 @@ const ecoHeritageImage = (file) =>
   ecoHeritageAssets[`../assets/eco-heritage/gallery/${file}.webp`];
 
 const ecoHeritageGalleryFiles = [
-  'eco-01-sunset-deck',
-  'eco-02-bird-gallery',
-  'eco-03-ruins-walk',
-  'eco-04-masterplan',
-  'eco-05-site-condition',
-  'eco-06-section',
-  'eco-07-habitat',
-  'eco-08-sunken-hide',
-  'eco-09-access',
-  'eco-10-keep-erase',
-  'eco-11-materials',
+  'eco-01-masterplan',
+  'eco-02-ruins-view',
+  'eco-03-sunset',
+  'eco-04-bird-gallery',
+  'eco-05-riverside-planting',
+  'eco-06-water-edge',
+  'eco-07-sunken-hide-detail',
+  'eco-08-gallery-detail',
 ];
 
 const ecoHeritageGalleryLabels = [
-  '日落平台 / 环线临江段',
-  '鸟类画廊 / 观察与展示',
-  '废墟步道 / 遗址边缘',
-  '总体设计 / 生态遗产环',
-  '场地现状 / 历史与珠江',
-  "剖面 A-A' / 五类生境带",
-  '栖息地 / 林地、水塘与河岸',
-  '下沉观察点 / 暗处观看',
-  '入口与不可进入核心',
-  '场地层积 / 保留与清除',
-  '材料与构造策略',
+  '总平面 / 生态遗产环',
+  '观遗址 / 废墟步道',
+  '落日平台 / 环线临江段',
+  '鸟类画廊 / 展示桥',
+  '江边种植 / 河岸生境',
+  '水边观察 / 遗址水塘',
+  '下沉观察点 / 剖面与旧墙',
+  '展示桥 / 构造剖面',
 ];
 
 export const profile = {
@@ -455,8 +449,8 @@ const ecoHeritageProject = {
   year: '2026.09—2026.11',
   role: '独立设计 / Individual Work',
   context: '香港大学 MLA Vertical Studio',
-  image: ecoHeritageImage('eco-01-sunset-deck'),
-  imageAlt: '生态遗产环日落平台与珠江岸线',
+  image: ecoHeritageImage('eco-02-ruins-view'),
+  imageAlt: '生态遗产环观遗址步道与废墟',
   imagePosition: 'center',
   summary:
     '在珠江海珠段的南石头监狱遗址与镇南炮台之间，以一条连续起伏的生态遗产环线组织观看，让核心遗址与鸟类栖息地保持不被进入，以分离实现共存。',
