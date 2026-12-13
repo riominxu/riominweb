@@ -129,6 +129,42 @@ const industrialStrataLabels = [
   '新旧并置研究 / 空间策略',
 ];
 
+const ecoHeritageAssets = import.meta.glob('../assets/eco-heritage/gallery/*.webp', {
+  eager: true,
+  import: 'default',
+});
+
+const ecoHeritageImage = (file) =>
+  ecoHeritageAssets[`../assets/eco-heritage/gallery/${file}.webp`];
+
+const ecoHeritageGalleryFiles = [
+  'eco-01-sunset-deck',
+  'eco-02-bird-gallery',
+  'eco-03-ruins-walk',
+  'eco-04-masterplan',
+  'eco-05-site-condition',
+  'eco-06-section',
+  'eco-07-habitat',
+  'eco-08-sunken-hide',
+  'eco-09-access',
+  'eco-10-keep-erase',
+  'eco-11-materials',
+];
+
+const ecoHeritageGalleryLabels = [
+  '日落平台 / 环线临江段',
+  '鸟类画廊 / 观察与展示',
+  '废墟步道 / 遗址边缘',
+  '总体设计 / 生态遗产环',
+  '场地现状 / 历史与珠江',
+  "剖面 A-A' / 五类生境带",
+  '栖息地 / 林地、水塘与河岸',
+  '下沉观察点 / 暗处观看',
+  '入口与不可进入核心',
+  '场地层积 / 保留与清除',
+  '材料与构造策略',
+];
+
 export const profile = {
   name: '徐韫琳',
   roman: 'XU YUNLIN',
@@ -408,9 +444,41 @@ const pawsProject = {
   tags: ['Information Design', 'Editorial', 'Research'],
 };
 
+const ecoHeritageProject = {
+  id: 'eco-heritage-ring',
+  index: '04',
+  title: '生态遗产环',
+  titleLead: '生态遗产环',
+  titleTail: '——废墟、鸟类与人的分离共生',
+  english: 'ECO-HERITAGE RING',
+  category: '景观设计 · 生态遗产 · 鸟类栖息地',
+  year: '2026.09—2026.11',
+  role: '独立设计 / Individual Work',
+  context: '香港大学 MLA Vertical Studio',
+  image: ecoHeritageImage('eco-01-sunset-deck'),
+  imageAlt: '生态遗产环日落平台与珠江岸线',
+  imagePosition: 'center',
+  summary:
+    '在珠江海珠段的南石头监狱遗址与镇南炮台之间，以一条连续起伏的生态遗产环线组织观看，让核心遗址与鸟类栖息地保持不被进入，以分离实现共存。',
+  description:
+    '项目将场地读作四层占用的叠写：镇南炮台、南石头监狱、五羊自行车厂与考古发掘。设计不进入核心，而是沿遗址边缘布置一条在 -1.50 至 +8.00 米之间起伏的连续环线，串联三个入口、鸟类画廊、日落平台、废墟步道与下沉观察点；内部留给废墟、水塘与鸟类。植物与材料按鸟类安全、低反射与可逆构造选择，让一条细环同时成为边界、路径与观看装置。',
+  metrics: [
+    { value: '01', label: '条连续环线' },
+    { value: '05', label: '个生境带' },
+    { value: '03', label: '个场地入口' },
+  ],
+  gallery: ecoHeritageGalleryFiles.map((file, index) => ({
+    src: ecoHeritageImage(file),
+    label: ecoHeritageGalleryLabels[index],
+    alt: `生态遗产环项目图像：${ecoHeritageGalleryLabels[index]}`,
+  })),
+  deliverables: ['场地研究', '总体设计', '生态剖面', '节点设计', '材料策略'],
+  tags: ['Ecological Heritage', 'Bird Habitat', 'Landscape Architecture', 'Coexistence'],
+};
+
 const butterflyProject = {
   id: 'butterfly-habitat',
-  index: '04',
+  index: '05',
   title: '非人类生境——基于GIS分析的香港蝴蝶栖息地重建',
   titleLead: '非人类生境',
   titleTail: '——基于GIS分析的香港蝴蝶栖息地重建',
@@ -477,7 +545,7 @@ const butterflyProject = {
 
 const shiweitangProject = {
   id: 'shiweitang',
-  index: '05',
+  index: '06',
   title: '后工业景观——广州石围塘火车站的新生',
   titleLead: '后工业景观',
   titleTail: '——广州石围塘火车站的新生',
@@ -539,7 +607,7 @@ const shiweitangProject = {
 
 const westJuyeProject = {
   id: 'west-juye',
-  index: '06',
+  index: '07',
   title: '水、流动和土地的记忆——唤醒沉睡的济南西巨野河',
   titleLead: '水、流动和土地的记忆',
   titleTail: '——唤醒沉睡的济南西巨野河',
@@ -606,7 +674,7 @@ const westJuyeProject = {
 
 const landfillProject = {
   id: 'landfill-park',
-  index: '07',
+  index: '08',
   title: '棕地修复——从垃圾填埋场到生态公园',
   titleLead: '棕地修复',
   titleTail: '——从垃圾填埋场到生态公园',
@@ -659,7 +727,7 @@ const landfillProject = {
 
 const chiangMaiProject = {
   id: 'chiang-mai',
-  index: '08',
+  index: '09',
   title: '清迈正念之旅',
   english: 'MINDFULNESS JOURNEY / CHIANG MAI',
   category: '实体模型 · 展览设计 · 空间研究',
@@ -689,7 +757,7 @@ const chiangMaiProject = {
 
 const industrialStrataProject = {
   id: 'industrial-strata',
-  index: '09',
+  index: '10',
   title: '重层工业',
   english: 'INDUSTRIAL STRATA / GUANGZHOU',
   category: '工业遗产 · 实体模型 · 展览研究',
@@ -752,6 +820,7 @@ export const projectCategories = [
     description: '从生态分析到空间落地，在场地、行为与时间之间，寻找可被体验的景观叙事。',
     theme: 'landscape',
     projects: [
+      ecoHeritageProject,
       butterflyProject,
       shiweitangProject,
       westJuyeProject,
