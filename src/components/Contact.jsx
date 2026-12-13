@@ -34,7 +34,7 @@ export default function Contact() {
   const { time, date } = useHKTime();
 
   return (
-    <section className="contact" id="contact" aria-labelledby="contact-title">
+    <section className="contact" id="contact" aria-label="联系">
       <div className="contact__bg" aria-hidden="true">
         <div className="contact__glow" />
         <div className="contact__rings">
@@ -54,25 +54,6 @@ export default function Contact() {
 
         <div className="contact__main">
           <div className="contact__lead">
-            <div className="contact__status" data-reveal>
-              <i aria-hidden="true" />
-              <span>CURRENTLY OPEN FOR SELECT PROJECTS</span>
-              <span>/</span>
-              <span>2026</span>
-            </div>
-
-            <h2 className="contact__title editorial-heading" id="contact-title" data-reveal>
-              一起做点
-              <br />
-              <span className="contact__title-indent">值得记住的</span>
-              <span className="accent-dot">。</span>
-            </h2>
-
-            <p className="contact__copy" data-reveal style={{ '--delay': '100ms' }}>
-              无论是一个品牌从零开始，还是一次视觉与 AI 的实验，
-              如果你也相信好的设计值得被认真对待——我们聊聊。
-            </p>
-
             <div className="contact__email-block" data-reveal style={{ '--delay': '160ms' }}>
               <span className="micro-label">START A CONVERSATION</span>
               <div className="contact__email-row">

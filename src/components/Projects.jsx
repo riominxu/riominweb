@@ -1,11 +1,6 @@
 import { useRef, useState } from 'react';
 import { projectCategories } from '../data/content';
-import { ArrowUpRight, Spark } from './Icons';
-
-const totalProjects = projectCategories.reduce(
-  (sum, category) => sum + category.projects.filter((project) => !project.placeholder).length,
-  0,
-);
+import { ArrowUpRight } from './Icons';
 
 function getProjectPreview(project) {
   if (project.id === 'paws') {
@@ -313,7 +308,7 @@ function ProjectCategory({ category, onOpen }) {
 
 export default function Projects({ onOpen }) {
   return (
-    <section className="section projects" id="work" aria-labelledby="projects-title">
+    <section className="section projects" id="work" aria-label="精选项目">
       <div className="container">
         <div className="section-head" data-reveal>
           <div className="section-head__left">
@@ -321,28 +316,6 @@ export default function Projects({ onOpen }) {
             <span className="section-name">SELECTED WORK / 精选项目</span>
           </div>
           <span className="section-meta">2023 — 2026</span>
-        </div>
-
-        <div className="projects__heading">
-          <div>
-            <h2 className="projects__title editorial-heading" id="projects-title" data-reveal>
-              精选项目<span className="accent-dot">.</span>
-            </h2>
-            <div className="projects__title-sub" data-reveal style={{ '--delay': '100ms' }}>
-              <span className="micro-label">A SELECTION OF RECENT WORK</span>
-              <span>按运营 / 景观分类浏览。</span>
-            </div>
-          </div>
-
-          <div className="projects__intro" data-reveal style={{ '--delay': '160ms' }}>
-            <span className="projects__count">{String(totalProjects).padStart(2, '0')}</span>
-            <p>
-              从校园公益到景观研究，从信息梳理到空间落地。
-              <br />
-              类别作为结构，项目作为证据。
-            </p>
-            <Spark size={15} />
-          </div>
         </div>
 
         <div className="project-category-index" data-reveal>
