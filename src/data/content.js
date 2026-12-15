@@ -159,6 +159,30 @@ const ecoHeritageGalleryLabels = [
   '展示桥 / 构造剖面',
 ];
 
+const pistaAssets = import.meta.glob('../assets/pista/gallery/*.webp', {
+  eager: true,
+  import: 'default',
+});
+
+const pistaImage = (file) =>
+  pistaAssets[`../assets/pista/gallery/${file}.webp`];
+
+const pistaGalleryFiles = [
+  'pista-01-open-poster',
+  'pista-02-brand-system',
+  'pista-03-character-design',
+  'pista-04-summer-social',
+  'pista-05-retro-festival',
+];
+
+const pistaGalleryLabels = [
+  '品牌海报 / Open PISTA',
+  '品牌识别 / 标志、色彩与图案',
+  'IP 角色 / Pico 小开',
+  '社媒海报 / 今天开壳',
+  '复古雪糕节海报 / Ice Cream Festival',
+];
+
 export const profile = {
   name: '徐韫琳',
   roman: 'XU YUNLIN',
@@ -375,7 +399,7 @@ const meowProject = {
 
 const lineageProject = {
   id: 'lineage',
-  index: '03',
+  index: '04',
   title: '岭南宗祠',
   english: 'LINEAGE',
   category: '文化研究 · 符号转译 · 空间',
@@ -404,7 +428,7 @@ const lineageProject = {
 
 const pawsProject = {
   id: 'paws',
-  index: '02',
+  index: '03',
   title: '宠物友好设计导则',
   english: 'PAWS & POLICY',
   category: '景观研究 · 信息设计 · 公众空间',
@@ -439,9 +463,41 @@ const pawsProject = {
   tags: ['Information Design', 'Editorial', 'Research'],
 };
 
+const pistaProject = {
+  id: 'pista-club',
+  index: '02',
+  title: 'PISTA CLUB',
+  titleLead: 'PISTA CLUB',
+  titleTail: '——开心果俱乐部',
+  english: 'PISTACHIO ICE CREAM / BRAND IDENTITY',
+  category: '品牌视觉 · IP 角色 · 包装系统 · 活动传播',
+  year: '2026',
+  role: '品牌设计 / IP 与视觉系统',
+  context: '概念品牌 / Concept Brand',
+  image: pistaImage('pista-01-open-poster'),
+  imageAlt: 'PISTA CLUB 开心果俱乐部品牌海报',
+  imagePosition: 'center',
+  summary:
+    '把开心果“开壳”的动作变成品牌动作 Open，用深森林绿、奶油白和开心果绿建立一套可在零售、节庆与社媒之间切换的识别系统。',
+  description:
+    'PISTA CLUB（开心果俱乐部）是一个以开心果软冰为核心的概念品牌，面向 18–35 岁、愿为设计和有趣付费的城市消费者：他们熟悉精品咖啡、抹茶与开心果甜点，也想要“成年人的童趣”。品牌把开心果成熟开壳的动作转译为品牌动作 Open 和 IP 角色 Pico（小开），以“开心，要趁冷吃”与“Happiness is best served cold”为主张；视觉以深森林绿、奶油白、开心果绿和陶土色为主，用高对比衬线字、手写体 Open、开心果壳 / 叶片图案建立识别，并以杂志感、复古雪糕节、手绘社媒三种语气，把同一套系统延伸到包装、海报、活动与内容。',
+  metrics: [
+    { value: '18–35', label: '岁核心人群' },
+    { value: '03', label: '种内容语气' },
+    { value: '01', label: '个品牌 IP' },
+  ],
+  gallery: pistaGalleryFiles.map((file, index) => ({
+    src: pistaImage(file),
+    label: pistaGalleryLabels[index],
+    alt: `PISTA CLUB 项目图像：${pistaGalleryLabels[index]}`,
+  })),
+  deliverables: ['品牌策略', '视觉识别', 'IP 角色', '包装系统', '海报与社媒', '活动视觉'],
+  tags: ['Brand Identity', 'Packaging', 'Character Design', 'Campaign'],
+};
+
 const ecoHeritageProject = {
   id: 'eco-heritage-ring',
-  index: '04',
+  index: '05',
   title: '生态遗产环',
   titleLead: '生态遗产环',
   titleTail: '——废墟、鸟类与人的分离共生',
@@ -473,7 +529,7 @@ const ecoHeritageProject = {
 
 const butterflyProject = {
   id: 'butterfly-habitat',
-  index: '05',
+  index: '06',
   title: '非人类生境——基于GIS分析的香港蝴蝶栖息地重建',
   titleLead: '非人类生境',
   titleTail: '——基于GIS分析的香港蝴蝶栖息地重建',
@@ -540,7 +596,7 @@ const butterflyProject = {
 
 const shiweitangProject = {
   id: 'shiweitang',
-  index: '06',
+  index: '07',
   title: '后工业景观——广州石围塘火车站的新生',
   titleLead: '后工业景观',
   titleTail: '——广州石围塘火车站的新生',
@@ -602,7 +658,7 @@ const shiweitangProject = {
 
 const westJuyeProject = {
   id: 'west-juye',
-  index: '07',
+  index: '08',
   title: '水、流动和土地的记忆——唤醒沉睡的济南西巨野河',
   titleLead: '水、流动和土地的记忆',
   titleTail: '——唤醒沉睡的济南西巨野河',
@@ -669,7 +725,7 @@ const westJuyeProject = {
 
 const landfillProject = {
   id: 'landfill-park',
-  index: '08',
+  index: '09',
   title: '棕地修复——从垃圾填埋场到生态公园',
   titleLead: '棕地修复',
   titleTail: '——从垃圾填埋场到生态公园',
@@ -722,7 +778,7 @@ const landfillProject = {
 
 const chiangMaiProject = {
   id: 'chiang-mai',
-  index: '09',
+  index: '10',
   title: '清迈正念之旅',
   english: 'MINDFULNESS JOURNEY / CHIANG MAI',
   category: '实体模型 · 展览设计 · 空间研究',
@@ -752,7 +808,7 @@ const chiangMaiProject = {
 
 const industrialStrataProject = {
   id: 'industrial-strata',
-  index: '10',
+  index: '11',
   title: '重层工业',
   english: 'INDUSTRIAL STRATA / GUANGZHOU',
   category: '工业遗产 · 实体模型 · 展览研究',
@@ -796,7 +852,7 @@ export const projectCategories = [
     english: 'OPERATIONS / COMMUNITY',
     description: '以真实议题为起点，从研究、内容、界面到线下传播，让一个想法形成可持续的公共行动。',
     theme: 'operations',
-    projects: [meowProject, pawsProject],
+    projects: [meowProject, pistaProject, pawsProject],
   },
   {
     id: 'design-research',

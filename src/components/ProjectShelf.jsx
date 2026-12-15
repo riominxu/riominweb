@@ -3,6 +3,7 @@ import { allProjects, profile } from '../data/content';
 
 const SHELF_ORDER = [
   'meow',
+  'pista-club',
   'paws',
   'lineage',
   'eco-heritage-ring',
@@ -18,6 +19,7 @@ const SHORT_LABEL = {
   meow: 'MEOW CAMPUS',
   lineage: 'LINEAGE',
   paws: 'PAWS & POLICY',
+  'pista-club': 'PISTA CLUB',
   'eco-heritage-ring': 'ECO-HERITAGE',
   'butterfly-habitat': 'BUTTERFLY HABITAT',
   shiweitang: 'SHIWEITANG',
